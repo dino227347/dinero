@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Finanzas - Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <h1>📊 Dashboard Financiero</h1>
+
+    <section>
+        <h2>Resumen General</h2>
+        <p>Capital Inicial: <span id="capitalInicial">0</span></p>
+        <p>Capital Total: <span id="capitalTotal">0</span></p>
+        <p>Capital Disponible: <span id="capitalDisponible">0</span></p>
+        <p>Capital en Reinversión: <span id="capitalReinvertido">0</span></p>
+        <p>Crecimiento Absoluto: <span id="crecimientoAbsoluto">0</span></p>
+        <p>Crecimiento %: <span id="crecimientoPorcentual">0%</span></p>
+        <p>ROI General: <span id="roiGeneral">0%</span></p>
+    </section>
+
+    <section>
+        <h2>Vista de Gráfica</h2>
+        <button onclick="setVista('global')">Global</button>
+        <button onclick="setVista('mensual')">Mensual</button>
+        <button onclick="setVista('semanal')">Semanal</button>
+
+        <canvas id="graficaCapital"></canvas>
+    </section>
+
+    <section>
+        <a href="movimientos.html">
+            <button>Registrar / Gestionar Movimientos</button>
+        </a>
+    </section>
+
+    <script src="js/storage.js"></script>
+    <script src="js/finance.js"></script>
+    <script src="js/chart.js"></script>
+    <script src="js/ui.js"></script>
+
+</body>
+</html>

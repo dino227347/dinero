@@ -1,0 +1,35 @@
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #00ffcc;
+}
+
+button {
+    background-color: #00ffcc;
+    border: none;
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #00ccaa;
+}
+
+input, select {
+    padding: 5px;
+    margin: 5px 0;
+    width: 200px;
+}
+
+canvas {
+    background-color: #111;
+    margin-top: 20px;
+    max-width: 100%;
+}

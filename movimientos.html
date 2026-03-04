@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Finanzas - Movimientos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>💰 Registrar Movimiento</h1>
+
+    <section>
+        <h2>Nuevo Movimiento</h2>
+
+        <label>Tipo:</label>
+        <select id="tipo">
+            <option value="ingreso">Ingreso</option>
+            <option value="egreso">Egreso</option>
+            <option value="reinversion">Reinversión</option>
+        </select>
+
+        <br><br>
+
+        <label>Monto:</label>
+        <input type="number" id="monto" step="0.01">
+
+        <br><br>
+
+        <label>Fecha:</label>
+        <input type="date" id="fecha">
+
+        <br><br>
+
+        <label>Descripción:</label>
+        <input type="text" id="descripcion">
+
+        <br><br>
+
+        <button onclick="registrarMovimiento()">Guardar</button>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Reinversiones Activas</h2>
+        <div id="listaReinversiones"></div>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Historial de Movimientos</h2>
+        <div id="historialMovimientos"></div>
+    </section>
+
+    <hr>
+
+    <section>
+        <a href="index.html">
+            <button>Volver al Dashboard</button>
+        </a>
+    </section>
+
+    <script src="js/storage.js"></script>
+    <script src="js/finance.js"></script>
+    <script src="js/ui.js"></script>
+
+</body>
+</html>
